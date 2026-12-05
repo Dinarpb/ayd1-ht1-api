@@ -5,7 +5,7 @@ const PORT = process.env.PORT || 3000;
 app.get('/', (req, res) => {
   res.json({
     nombre: 'Dina Perez',
-    cancion_favorita: 'Gil - Milo J'
+    cancion_favorita: 'Free Spirits - Ca7riel & Paco Amoroso'
   });
 });
 
